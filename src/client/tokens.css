@@ -1,0 +1,150 @@
+/* THE CIRCUIT · Hallmark Grade Game System · genre: playful-editorial
+   Restraint, solid colors, tactile game feel, high contrast, zero AI slop */
+:root,
+:root[data-theme="light"] {
+  /* Solid neutral base */
+  --c-base:          #f8fafc;           /* Clean solid off-white canvas */
+  --c-base-alt:      #f1f5f9;           /* Secondary card background */
+  --c-surface:       #ffffff;           /* Crisp solid white card surface */
+  --c-ink:           #0f172a;           /* Deep solid black/slate (highest contrast) */
+  --c-ink-muted:     #475569;           /* Solid slate secondary text */
+  --c-border:        #cbd5e1;           /* Crisp solid border */
+  --c-border-strong: #94a3b8;           /* Strong solid boundary */
+  --c-on-ink:        #ffffff;           /* Pure white text on dark buttons */
+  --c-scrim:         rgba(15, 23, 42, 0.65);
+  --c-focus:         #2563eb;           /* High contrast focus ring */
+
+  /* Canvas background dot grid */
+  --c-canvas-bg:     #f1f5f9;
+  --c-canvas-dot:    #cbd5e1;
+
+  /* Solid Leg accents (Wordle / Connections grade) */
+  --c-blink:         #d97706;           /* Ochre */
+  --c-halve:         #0d9488;           /* Solid Teal */
+  --c-halve-soft:    #f0fdfa;           /* Soft Teal tint */
+  --c-machine:       #4f46e5;           /* Solid Indigo */
+  --c-machine-soft:  #eef2ff;           /* Soft Indigo tint */
+  --c-fewer:         #d97706;           /* Solid Amber/Clay */
+  --c-accent-fewer:  #d97706;
+  --c-fewer-soft:    #fffbeb;           /* Soft Amber tint */
+  --c-unan:          #e11d48;           /* Solid Crimson Rose */
+  --c-accent-unan:   #e11d48;
+  --c-unan-soft:     #fff1f2;           /* Soft Rose tint */
+
+  /* Score glyphs (Wordle solid colors) */
+  --c-glyph-great:   #16a34a;           /* Solid Green (★ Excellent) */
+  --c-glyph-good:    #eab308;           /* Solid Gold (◆ Good) */
+  --c-glyph-ok:      #ea580c;           /* Solid Orange (● OK) */
+  --c-glyph-miss:    #334155;           /* Solid Charcoal (× Miss) */
+
+  /* Typography */
+  --f-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --f-mono: 'JetBrains Mono', 'SF Mono', 'Fira Mono', ui-monospace, monospace;
+
+  /* Radius */
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --r-full: 9999px;
+
+  /* Spacing */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+
+  /* Layout */
+  --frame-max: 560px;  /* Optimal web/desktop puzzle cabinet width */
+
+  /* Shadows (solid tactile game feel) */
+  --shadow-card: 0 2px 4px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.08);
+  --shadow-elevated: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+  --shadow-tile: 0 2px 0 var(--c-border);
+  --shadow-btn: 0 2px 0 rgba(15, 23, 42, 0.2);
+}
+
+/* Dark Mode Theme Tokens (solid, high contrast, zero AI slop) */
+:root[data-theme="dark"] {
+  --c-base:          #090d16;           /* Deep solid obsidian/slate canvas */
+  --c-base-alt:      #131c2e;           /* Secondary card/header surface */
+  --c-surface:       #182235;           /* Solid slate-navy card surface */
+  --c-ink:           #f8fafc;           /* Crisp solid white/slate text */
+  --c-ink-muted:     #94a3b8;           /* Solid secondary text */
+  --c-border:        #2d3c54;           /* Solid border */
+  --c-border-strong: #475569;           /* Strong solid boundary */
+  --c-on-ink:        #090d16;           /* Deep dark text on bright buttons */
+  --c-scrim:         rgba(0, 0, 0, 0.75);
+  --c-focus:         #60a5fa;           /* High contrast light blue focus ring */
+
+  --c-canvas-bg:     #060911;
+  --c-canvas-dot:    #1e293b;
+
+  --c-blink:         #f59e0b;           /* Amber */
+  --c-halve:         #14b8a6;           /* Teal 500 */
+  --c-halve-soft:    #042f2e;           /* Dark teal tint */
+  --c-machine:       #818cf8;           /* Indigo 400 */
+  --c-machine-soft:  #1e1b4b;           /* Dark indigo tint */
+  --c-fewer:         #f59e0b;           /* Amber 500 */
+  --c-accent-fewer:  #f59e0b;
+  --c-fewer-soft:    #451a03;           /* Dark amber tint */
+  --c-unan:          #fb7185;           /* Rose 400 */
+  --c-accent-unan:   #fb7185;
+  --c-unan-soft:     #4c0519;           /* Dark rose tint */
+
+  --c-glyph-great:   #22c55e;           /* Solid Green (★) */
+  --c-glyph-good:    #eab308;           /* Solid Gold (◆) */
+  --c-glyph-ok:      #f97316;           /* Solid Orange (●) */
+  --c-glyph-miss:    #64748b;           /* Slate (×) */
+
+  --shadow-card: 0 2px 4px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-elevated: 0 10px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.3);
+  --shadow-tile: 0 2px 0 var(--c-border);
+  --shadow-btn: 0 2px 0 rgba(0, 0, 0, 0.6);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --c-base:          #090d16;
+    --c-base-alt:      #131c2e;
+    --c-surface:       #182235;
+    --c-ink:           #f8fafc;
+    --c-ink-muted:     #94a3b8;
+    --c-border:        #2d3c54;
+    --c-border-strong: #475569;
+    --c-on-ink:        #090d16;
+    --c-scrim:         rgba(0, 0, 0, 0.75);
+    --c-focus:         #60a5fa;
+
+    --c-canvas-bg:     #060911;
+    --c-canvas-dot:    #1e293b;
+
+    --c-blink:         #f59e0b;
+    --c-halve:         #14b8a6;
+    --c-halve-soft:    #042f2e;
+    --c-machine:       #818cf8;
+    --c-machine-soft:  #1e1b4b;
+    --c-fewer:         #f59e0b;
+    --c-accent-fewer:  #f59e0b;
+    --c-fewer-soft:    #451a03;
+    --c-unan:          #fb7185;
+    --c-accent-unan:   #fb7185;
+    --c-unan-soft:     #4c0519;
+
+    --c-glyph-great:   #22c55e;
+    --c-glyph-good:    #eab308;
+    --c-glyph-ok:      #f97316;
+    --c-glyph-miss:    #64748b;
+
+    --shadow-card: 0 2px 4px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-elevated: 0 10px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.3);
+    --shadow-tile: 0 2px 0 var(--c-border);
+    --shadow-btn: 0 2px 0 rgba(0, 0, 0, 0.6);
+  }
+}
+
